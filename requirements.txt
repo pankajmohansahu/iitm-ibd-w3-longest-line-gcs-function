@@ -1,0 +1,5 @@
+# Google Cloud Storage client — used to download the input file and upload the result file
+google-cloud-storage==2.18.2
+
+# Functions Framework — allows local testing of the Cloud Function
+functions-framework==3.8.2
